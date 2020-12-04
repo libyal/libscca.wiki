@@ -2,12 +2,10 @@ libscca is a library to access the Windows Prefetch File (SCCA) format.
 
 Project information:
 
-
 * Status: alpha
 * Licence: LGPLv3+
 
 Planned:
-
 
 * Multi-threading support
 
