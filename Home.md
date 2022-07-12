@@ -13,5 +13,5 @@ For more information see:
 
 * [How to build from source](https://github.com/libyal/libscca/wiki/Building)
 * [Downloads](https://github.com/libyal/libscca/releases)
-* [Documentation](https://github.com/libyal/libscca/tree/master/documentation)
+* [Documentation](https://github.com/libyal/libscca/tree/main/documentation)
 
